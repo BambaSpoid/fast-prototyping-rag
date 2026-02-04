@@ -10,8 +10,8 @@ Ce projet est une **implémentation pratique du cours _Retrieval Augmented Gener
 
 L’objectif est double :
 
-1. **Comprendre en profondeur les concepts RAG** (retrieval, augmentation, génération)
-2. **Mettre en place un projet professionnel** intégrant API, UI, tests, CI/CD et containerisation
+1. **Comprendre en profondeur les concepts RAG** (retrieval, augmentation, génération).
+2. **Mettre en place un projet professionnel** intégrant API, UI, tests, CI/CD et containerisation.
 
 ---
 
